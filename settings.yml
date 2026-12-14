@@ -1,0 +1,4 @@
+feedback_category_name:
+  type: string
+  default: "Feedback & Feature Requests"
+  description: "Exact category name where the vote CTA should appear."
