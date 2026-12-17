@@ -1,3 +1,14 @@
 en:
   theme_metadata:
-    description: "Standalone FYERS vote CTA for Post Voting topics in the configured feedback category."
+    description: "FYERS vote button for Discourse Topic Voting. Uses the native plugin for all vote storage and rules."
+    settings:
+      vote_categories: "Categories that show the FYERS vote button."
+  fyers_idea_vote:
+    vote: "Vote"
+    voted: "Voted"
+    aria_vote: "Vote for this idea. %{count} votes."
+    aria_voted: "You voted for this idea. %{count} votes. Press to remove your vote."
+    closed: "Voting is closed for this topic."
+    limit_reached: "You have used all your votes. Remove a vote to vote here."
+    announce_voted: "Vote added. %{count} votes."
+    announce_unvoted: "Vote removed. %{count} votes."

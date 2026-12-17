@@ -1,4 +1,29 @@
-feedback_category_name:
+vote_categories:
+  type: list
+  list_type: category
+  default: ""
+  description: "Categories that show the FYERS vote button. Pick Feedback & Feature Requests. Leave empty to fall back to the category name below."
+
+fallback_category_name:
   type: string
   default: "Feedback & Feature Requests"
-  description: "Exact category name where the vote CTA should appear."
+  description: "Used only when no category is picked above. Matched ignoring case and spaces."
+
+hide_native_header_vote:
+  type: bool
+  default: true
+  description: "Also hide the native vote box in the docked header (shown when scrolling) on topics that show the FYERS button."
+
+voted_color:
+  type: string
+  default: "#101F9B"
+  description: "Background colour of the voted state."
+
+vote_placement:
+  type: enum
+  default: category_right
+  choices:
+    - category_right
+    - beside_category
+    - below_title
+  description: "category_right: on the category row, pushed to the right edge of the title. beside_category: straight after the category name. below_title: on its own line under the category."
